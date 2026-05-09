@@ -1,0 +1,29 @@
+<resources>
+    <string-array name="issue_types">
+        <item>Select Issue Type</item>
+        <item>Water Problem</item>
+        <item>Electricity</item>
+        <item>Road Damage</item>
+        <item>Garbage</item>
+        <item>Drainage</item>
+        <item>Street Light</item>
+        <item>Public Safety</item>
+        <item>Other</item>
+    </string-array>
+    "
+    <string name="app_name">CivicIssue</string>
+    <string name="default_web_client_id" />
+    <string name="open">Open Drawer</string>
+    <string name="close">Close Drawer</string>
+    <string name="report_issue">Report Issue</string>
+    <string name="issue_type">Issue Type</string>
+    <string name="description">Description</string>
+    <string name="desc_hint">Describe the issue...</string>
+    <string name="attach_image">Attach Image</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="current_location">Current Location</string>
+    <string name="detect_location">Detect location...</string>
+    <string name="detect">Detect</string>
+    <string name="submit">Submit</string>
+
+</resources>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#0B1220"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 🔥 CARD CONTAINER -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_card_dark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- TITLE -->
+            <TextView
+                android:text="Send Notification"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- EMAIL LABEL -->
+            <TextView
+                android:text="User email (optional)"
+                android:textColor="#9CA3AF"
+                android:textSize="12sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- EMAIL INPUT -->
+            <EditText
+                android:id="@+id/emailInput"
+                android:hint="user@example.com (leave empty for all users)"
+                android:textColor="@android:color/white"
+                android:textColorHint="#6B7280"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"/>
+
+            <!-- MESSAGE LABEL -->
+            <TextView
+                android:text="Notification message"
+                android:textColor="#9CA3AF"
+                android:textSize="12sp"
+                android:layout_marginTop="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- MESSAGE BOX -->
+            <EditText
+                android:id="@+id/messageInput"
+                android:hint="Write a public update for residents..."
+                android:textColor="@android:color/white"
+                android:textColorHint="#6B7280"
+                android:background="@drawable/bg_input"
+                android:gravity="top"
+                android:padding="12dp"
+                android:minLines="4"
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"/>
+
+            <!-- FOOTER TEXT -->
+            <TextView
+                android:text="The latest notifications are shown on the user complaints page."
+                android:textColor="#6B7280"
+                android:textSize="11sp"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- BUTTON ALIGN RIGHT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:layout_marginTop="12dp">
+
+                <Button
+                    android:id="@+id/sendBtn"
+                    android:text="Send update"
+                    android:textColor="@android:color/white"
+                    android:background="@drawable/bg_button_blue"
+                    android:paddingHorizontal="20dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

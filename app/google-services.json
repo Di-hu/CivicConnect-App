@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667543156258",
+    "project_id": "civicissue-6fee5",
+    "storage_bucket": "civicissue-6fee5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667543156258:android:3a746c95420163fcd53c7b",
+        "android_client_info": {
+          "package_name": "com.example.civicissue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRfkRqA7rWAunZ4kjH2rdckPejuvisr5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
